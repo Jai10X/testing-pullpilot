@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 // Function to add two numbers
-int add(int a, int b) {
-    return a + b;
+int sub(int a, int b) {
+    return a - b;
 }
 
 int main() {
@@ -16,10 +16,10 @@ int main() {
     scanf("%d", &num2);
 
     // Calling the add function
-    result = add(num1, num2);
+    result = sub(num1, num2);
 
     // Displaying the result
-    printf("Sum = %d\n", result);
+    printf("diff = %d\n", result);
 
     return 0;
 }
